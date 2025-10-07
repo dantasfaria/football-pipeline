@@ -1,0 +1,56 @@
+# --- OS / IDE ---
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# --- Env & secrets (never commit) ---
+.env
+.env.*
+*.env
+*.pem
+*.key
+*.crt
+
+# --- Airflow (keep DAGs/plugins, ignore logs) ---
+logs/
+airflow_logs/
+airflow/*.db
+airflow/unittests.cfg
+
+# --- MinIO local volume (S3-like data lives here) ---
+minio-data/
+
+# --- Local data / scratch (we write to S3A, but just in case) ---
+data/
+tmp/
+tmp_*/
+.out/
+*.parquet
+*.csv
+*.json
+
+# --- Spark config with creds (commit an example instead) ---
+config/spark-defaults.conf
+config/*.local
+config/*secrets*.*
+
+# --- Docker noise ---
+*.log
+docker-compose.override.yml
+
+# --- Airflow ---
+airflow.cfg
+airflow.db
+webserver_config.py
+logs/
